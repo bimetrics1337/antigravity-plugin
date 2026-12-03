@@ -2,13 +2,13 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "bimetrics",
   "displayName": "bimetrics",
-  "version": "1.0.0",
-  "description": "Buchhaltung für Selbstständige und Unternehmen in Deutschland: Belege, E-Rechnungen, Bankumsätze, Mahnwesen, Kassenbuch und DATEV-Export per MCP.",
+  "version": "1.1.0",
+  "description": "bimetrics spart dir den Wechsel in die Buchhaltung. Belege, E-Rechnungen, Kassenbuch, UStVA-Entwürfe, Kommentare, Verlauf und DATEV-Export per MCP.",
   "logo": "assets/icon.png",
   "suggestedPrompts": [
     "Prüfe, welche Belege und Bankumsätze für den Monatsabschluss noch offen sind.",
-    "Zeige mir alle überfälligen offenen Rechnungen meines Unternehmens.",
-    "Erstelle einen Rechnungsentwurf und zeige mir die Vorschau vor dem Festschreiben."
+    "Zeig mir für die aktuelle Umsatzsteuer-Voranmeldung die Vorschau mit Zahllast und ob ELSTER-Stammdaten fehlen.",
+    "Erstelle für die Muster GmbH einen Rechnungsentwurf aus meinen Inventarartikeln und zeig mir die Vorschau. Noch nicht festschreiben."
   ],
   "author": {
     "name": "bimetrics GmbH",
@@ -24,9 +24,15 @@
     "rechnungen",
     "e-rechnung",
     "zugferd",
+    "inventar",
+    "abschläge",
+    "umsatzsteuer-voranmeldung",
+    "elster",
     "datev",
     "kassenbuch",
     "mahnwesen",
+    "kommentare",
+    "verlauf",
     "accounting",
     "invoicing",
     "germany",
